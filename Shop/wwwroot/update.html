@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+</head>
+<body>
+<form action="/api/v1/products/update" method="post" style = "margin-left: 20px">
+    <div><label>Id<input class="form-control" type="number" name="id"/></label></div>
+    <div><label>Название:<input class="form-control" type="text" name="Name"/></label></div>
+    <div><label>Цена:<input class="form-control" type="number" name="Price"/></label></div>
+    <div><label>Описание:<textarea class="form-control" type="text" name="Description"></textarea></label></div>
+    <div><label>URL изображение:<input class="form-control" type="text" name="ImageURL"/></label></div>
+    <div class="form-group">
+        <label>Категория:
+            <select class="form-control" name="ProductCategoryId">
+                <option value="1">Смартфон</option>
+                <option value="2">Холодильник</option>
+                <option value="3">Ноутбук</option>
+                <option value="4">Телевизор</option>
+            </select>
+        </label>
+    </div>
+    <div class="form-group">
+        <label>Бренд:
+            <select class="form-control" name="ProductBrandId">
+                <option value="1">Samsung</option>
+                <option value="2">Apple</option>
+                <option value="3">LG</option>
+                <option value="4">Asus</option>
+            </select>
+        </label>
+    </div>
+    <button type="submit" class="btn btn-primary">Сохранить</button>
+</form>
+</body>
+</html>
